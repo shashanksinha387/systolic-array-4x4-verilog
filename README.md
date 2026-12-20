@@ -12,7 +12,7 @@ architecture used in Google's TPU and many AI inference chips, scaled down to 4x
 - **8-bit unsigned** inputs, **32-bit** accumulators (no overflow, even for 255 x 255 everywhere)
 - **Output-stationary** dataflow: each PE owns one element of C
 - **10-cycle** compute latency from `start` to `done`
-- Fully synthesizable RTL, plain Verilog-2005 that runs in Vivado or Icarus Verilog
+- Fully synthesizable RTL, built for **Xilinx Vivado** (Tcl scripts included to create the project and run the simulation)
 - **Self-checking testbench**: 54 tests, 864 element checks, all passing in CI
 
 ---
@@ -85,23 +85,47 @@ Back-to-back multiplies work without a reset: `start` clears the accumulators.
 
 ---
 
-## Simulation
+## Running it in Vivado
 
-Requires [Icarus Verilog](https://steveicarus.github.io/iverilog/) (`sudo apt install iverilog`, or `brew install icarus-verilog`).
+Main flow: **Vivado** with its built-in simulator, xsim.
 
-```bash
-make sim        # build and run the self-checking testbench
-make wave       # same, and also write wave.vcd (open with: gtkwave wave.vcd)
-```
+### Option 1: one command (batch)
 
-Without make:
+From the repository folder, in a terminal where `vivado` is on the PATH
+(on Windows, the "Vivado Tcl Shell" or "Vivado Command Prompt"):
 
 ```bash
-iverilog -g2005 -Wall -o sim.out rtl/*.v tb/*.v && vvp sim.out
+vivado -mode batch -source vivado/run_sim.tcl
 ```
 
-In **Vivado**, add `rtl/*.v` as design sources and `tb/tb_accelerator_top.v` as a simulation
-source, set `tb_accelerator_top` as top, and run behavioral simulation.
+This creates the project, runs the behavioral simulation and prints the test results,
+ending with `ALL TESTS PASSED: 54 tests, 864 element checks`.
+
+### Option 2: Vivado GUI
+
+1. Open Vivado. In the **Tcl Console** at the bottom, go to the repository folder and source the project script:
+   ```tcl
+   cd C:/path/to/systolic-array-4x4-verilog
+   source vivado/create_project.tcl
+   ```
+   This creates `vivado/build/systolic_array_4x4.xpr` with `rtl/*.v` as design sources
+   (top: `accelerator_top`) and the testbench as the simulation source (top: `tb_accelerator_top`).
+2. In the Flow Navigator, click **SIMULATION > Run Simulation > Run Behavioral Simulation**.
+3. The results appear in the **Tcl Console** tab. Add signals such as `uut/busy`, `uut/done`,
+   `uut/SA/c_out` and `uut/result` to the waveform window to watch the wavefront move through the array.
+
+The default part is an Artix-7 `xc7a35tcpg236-1` (Basys 3). For another board, pass its part:
+`vivado -mode batch -source vivado/run_sim.tcl -tclargs xc7z020clg400-1`.
+To synthesize, open the project and click **Run Synthesis**; the design top is `accelerator_top`.
+
+### Without Vivado (Icarus Verilog)
+
+The same testbench also runs on the free [Icarus Verilog](https://steveicarus.github.io/iverilog/)
+simulator. This is what the GitHub Actions check uses, since Vivado can't run on GitHub's servers:
+
+```bash
+make sim        # or: iverilog -g2005 -Wall -o sim.out rtl/*.v tb/*.v && vvp sim.out
+```
 
 ---
 
@@ -167,7 +191,8 @@ an output bus too narrow for 16 results), is in [docs/bug-fixes.md](docs/bug-fix
 rtl/        synthesizable Verilog
 tb/         self-checking testbench
 docs/       diagram and design history
-Makefile    make sim / make wave
+vivado/     Tcl scripts: create the Vivado project, run the xsim simulation
+Makefile    Icarus Verilog simulation (used by CI)
 .github/    CI: runs the testbench on every push
 ```
 

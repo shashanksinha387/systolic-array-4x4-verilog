@@ -10,3 +10,7 @@ sim.out
 *.runs/
 *.sim/
 *.ip_user_files/
+vivado/build/
+xsim.dir/
+*.wdb
+*.pb
