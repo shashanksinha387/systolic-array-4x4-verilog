@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker><marker id="ab" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2a7ab0"/></marker><marker id="ag" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3c9a50"/></marker></defs>
+<text x="380.0" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">4x4 output-stationary systolic array: C = A x B</text>
+<text x="290.0" y="70" text-anchor="middle" font-size="13" fill="#3c9a50">B[k][0]</text>
+<text x="290.0" y="86" text-anchor="middle" font-size="11" fill="#777">delay 0</text>
+<line x1="290.0" y1="92" x2="290.0" y2="126" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<text x="400.0" y="70" text-anchor="middle" font-size="13" fill="#3c9a50">B[k][1]</text>
+<text x="400.0" y="86" text-anchor="middle" font-size="11" fill="#777">delay 1</text>
+<line x1="400.0" y1="92" x2="400.0" y2="126" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<text x="510.0" y="70" text-anchor="middle" font-size="13" fill="#3c9a50">B[k][2]</text>
+<text x="510.0" y="86" text-anchor="middle" font-size="11" fill="#777">delay 2</text>
+<line x1="510.0" y1="92" x2="510.0" y2="126" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<text x="620.0" y="70" text-anchor="middle" font-size="13" fill="#3c9a50">B[k][3]</text>
+<text x="620.0" y="86" text-anchor="middle" font-size="11" fill="#777">delay 3</text>
+<line x1="620.0" y1="92" x2="620.0" y2="126" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<text x="120" y="168.0" text-anchor="middle" font-size="13" fill="#2a7ab0">A[0][k]</text>
+<text x="120" y="184.0" text-anchor="middle" font-size="11" fill="#777">delay 0</text>
+<line x1="165" y1="170.0" x2="246" y2="170.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<text x="120" y="278.0" text-anchor="middle" font-size="13" fill="#2a7ab0">A[1][k]</text>
+<text x="120" y="294.0" text-anchor="middle" font-size="11" fill="#777">delay 1</text>
+<line x1="165" y1="280.0" x2="246" y2="280.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<text x="120" y="388.0" text-anchor="middle" font-size="13" fill="#2a7ab0">A[2][k]</text>
+<text x="120" y="404.0" text-anchor="middle" font-size="11" fill="#777">delay 2</text>
+<line x1="165" y1="390.0" x2="246" y2="390.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<text x="120" y="498.0" text-anchor="middle" font-size="13" fill="#2a7ab0">A[3][k]</text>
+<text x="120" y="514.0" text-anchor="middle" font-size="11" fill="#777">delay 3</text>
+<line x1="165" y1="500.0" x2="246" y2="500.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="250" y="130" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="290.0" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE00</text>
+<text x="290.0" y="184" text-anchor="middle" font-size="12" fill="#555">C[0][0] +=</text>
+<text x="290.0" y="198" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="332" y1="170.0" x2="356" y2="170.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="290.0" y1="212" x2="290.0" y2="236" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="360" y="130" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="400.0" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE01</text>
+<text x="400.0" y="184" text-anchor="middle" font-size="12" fill="#555">C[0][1] +=</text>
+<text x="400.0" y="198" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="442" y1="170.0" x2="466" y2="170.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="400.0" y1="212" x2="400.0" y2="236" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="470" y="130" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="510.0" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE02</text>
+<text x="510.0" y="184" text-anchor="middle" font-size="12" fill="#555">C[0][2] +=</text>
+<text x="510.0" y="198" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="552" y1="170.0" x2="576" y2="170.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="510.0" y1="212" x2="510.0" y2="236" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="580" y="130" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="620.0" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE03</text>
+<text x="620.0" y="184" text-anchor="middle" font-size="12" fill="#555">C[0][3] +=</text>
+<text x="620.0" y="198" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="620.0" y1="212" x2="620.0" y2="236" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="250" y="240" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="290.0" y="272" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE10</text>
+<text x="290.0" y="294" text-anchor="middle" font-size="12" fill="#555">C[1][0] +=</text>
+<text x="290.0" y="308" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="332" y1="280.0" x2="356" y2="280.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="290.0" y1="322" x2="290.0" y2="346" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="360" y="240" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="400.0" y="272" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE11</text>
+<text x="400.0" y="294" text-anchor="middle" font-size="12" fill="#555">C[1][1] +=</text>
+<text x="400.0" y="308" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="442" y1="280.0" x2="466" y2="280.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="400.0" y1="322" x2="400.0" y2="346" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="470" y="240" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="510.0" y="272" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE12</text>
+<text x="510.0" y="294" text-anchor="middle" font-size="12" fill="#555">C[1][2] +=</text>
+<text x="510.0" y="308" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="552" y1="280.0" x2="576" y2="280.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="510.0" y1="322" x2="510.0" y2="346" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="580" y="240" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="620.0" y="272" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE13</text>
+<text x="620.0" y="294" text-anchor="middle" font-size="12" fill="#555">C[1][3] +=</text>
+<text x="620.0" y="308" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="620.0" y1="322" x2="620.0" y2="346" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="250" y="350" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="290.0" y="382" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE20</text>
+<text x="290.0" y="404" text-anchor="middle" font-size="12" fill="#555">C[2][0] +=</text>
+<text x="290.0" y="418" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="332" y1="390.0" x2="356" y2="390.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="290.0" y1="432" x2="290.0" y2="456" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="360" y="350" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="400.0" y="382" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE21</text>
+<text x="400.0" y="404" text-anchor="middle" font-size="12" fill="#555">C[2][1] +=</text>
+<text x="400.0" y="418" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="442" y1="390.0" x2="466" y2="390.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="400.0" y1="432" x2="400.0" y2="456" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="470" y="350" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="510.0" y="382" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE22</text>
+<text x="510.0" y="404" text-anchor="middle" font-size="12" fill="#555">C[2][2] +=</text>
+<text x="510.0" y="418" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="552" y1="390.0" x2="576" y2="390.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="510.0" y1="432" x2="510.0" y2="456" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="580" y="350" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="620.0" y="382" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE23</text>
+<text x="620.0" y="404" text-anchor="middle" font-size="12" fill="#555">C[2][3] +=</text>
+<text x="620.0" y="418" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="620.0" y1="432" x2="620.0" y2="456" stroke="#3c9a50" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="250" y="460" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="290.0" y="492" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE30</text>
+<text x="290.0" y="514" text-anchor="middle" font-size="12" fill="#555">C[3][0] +=</text>
+<text x="290.0" y="528" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="332" y1="500.0" x2="356" y2="500.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="360" y="460" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="400.0" y="492" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE31</text>
+<text x="400.0" y="514" text-anchor="middle" font-size="12" fill="#555">C[3][1] +=</text>
+<text x="400.0" y="528" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="442" y1="500.0" x2="466" y2="500.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="470" y="460" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="510.0" y="492" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE32</text>
+<text x="510.0" y="514" text-anchor="middle" font-size="12" fill="#555">C[3][2] +=</text>
+<text x="510.0" y="528" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<line x1="552" y1="500.0" x2="576" y2="500.0" stroke="#2a7ab0" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="580" y="460" width="80" height="80" rx="8" fill="#fff6e0" stroke="#d08a00" stroke-width="2"/>
+<text x="620.0" y="492" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">PE33</text>
+<text x="620.0" y="514" text-anchor="middle" font-size="12" fill="#555">C[3][3] +=</text>
+<text x="620.0" y="528" text-anchor="middle" font-size="12" fill="#555">a x b</text>
+<text x="380.0" y="575" text-anchor="middle" font-size="12" fill="#555">a moves right, b moves down, one PE per clock. Each PE keeps its own 32-bit sum (output-stationary).</text>
+</svg>
